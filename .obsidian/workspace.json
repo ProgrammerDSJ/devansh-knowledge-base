@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "5a4bb54b3e57a401",
+    "type": "split",
+    "children": [
+      {
+        "id": "99f5126fb14f29f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9860f01f81b7a3e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning StatQuest/02_Entropy_for_Data_Science.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02_Entropy_for_Data_Science"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4ed976941ab8e095",
+    "type": "split",
+    "children": [
+      {
+        "id": "24277f4b0935c299",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5192d8601863e64a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "06b21183e190dc13",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ccdcade9266e3ac2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e12c34fb46432cd4",
+    "type": "split",
+    "children": [
+      {
+        "id": "cea48640e0255235",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b64691faeee38115",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Machine Learning StatQuest/01_A_Gentle_Introduction_to_Machine_Learning.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 01_A_Gentle_Introduction_to_Machine_Learning"
+            }
+          },
+          {
+            "id": "8d28a301a1e64f95",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Machine Learning StatQuest/01_A_Gentle_Introduction_to_Machine_Learning.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 01_A_Gentle_Introduction_to_Machine_Learning"
+            }
+          },
+          {
+            "id": "70a543b401229e26",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "03c9c15e440e76a0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "cba4a9d0b4a51c46",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Machine Learning StatQuest/01_A_Gentle_Introduction_to_Machine_Learning.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 01_A_Gentle_Introduction_to_Machine_Learning"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b9860f01f81b7a3e",
+  "lastOpenFiles": [
+    "README.md",
+    "Machine Learning StatQuest/01_A_Gentle_Introduction_to_Machine_Learning.md",
+    "Machine Learning StatQuest/18_Logistic_Regression_Maximum_Likelihood.md",
+    "Machine Learning StatQuest/12_Using_Linear_Models_for_t_tests_and_ANOVA.md",
+    "Machine Learning StatQuest/05_Cross_Validation.md",
+    "Machine Learning StatQuest/20_Saturated_Models_and_Deviance.md",
+    "nlm_setup_list.txt",
+    "nlm_setup_help.txt",
+    "delete_notebooks.ps1",
+    "nlm_del_help_utf8.txt",
+    "nlm_del_help.txt",
+    "notebooks.txt",
+    "nlm_help_utf8.txt",
+    "nlm_help.txt",
+    "Machine Learning StatQuest/104_CNNs_in_PyTorch.md",
+    "Machine Learning StatQuest/103_CNN_Main_Ideas.md",
+    "Machine Learning StatQuest/102_XGBoost_Post_Script.md",
+    "Machine Learning StatQuest/101_SVM_Post_Script.md",
+    "Machine Learning StatQuest/100_PCA_Post_Script.md",
+    "Machine Learning StatQuest/99_K_Means_Post_Script.md",
+    "Machine Learning StatQuest/98_Seq2Seq_in_PyTorch.md",
+    "Machine Learning StatQuest/97_Seq2Seq_Main_Ideas.md",
+    "Machine Learning StatQuest/96_Attention_in_PyTorch.md",
+    "Machine Learning StatQuest/95_Attention_Mechanism.md",
+    "Machine Learning StatQuest/94_Transformers_in_PyTorch.md",
+    "Machine Learning StatQuest/93_Transformers_Main_Ideas.md",
+    "Machine Learning StatQuest/92_Word2Vec_in_PyTorch.md",
+    "Machine Learning StatQuest/91_Word_Embeddings_in_PyTorch.md",
+    "Machine Learning StatQuest/90_Word2Vec.md",
+    "Machine Learning StatQuest/89_Word_Embeddings.md",
+    "Machine Learning StatQuest/88_LSTMs_in_PyTorch.md",
+    "Machine Learning StatQuest/87_LSTM_Main_Ideas.md",
+    "Machine Learning StatQuest/86_RNNs_in_PyTorch.md",
+    "Machine Learning StatQuest/85_RNNs_Main_Ideas.md",
+    "Machine Learning StatQuest/09_Fitting_a_Line_to_Data.md.tmp.24272.1773312283029",
+    "Machine Learning StatQuest/08_Mutual_Information.md.tmp.24272.1773312282949"
+  ]
+}
